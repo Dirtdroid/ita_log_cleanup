@@ -1,5 +1,6 @@
 #!/bin/bash
 #This script is used to clean out IT Analytics log folders
+#Created by Joshua Jackson v1
 /usr/openv/analyticscollector/mbs/bin/aptare_agent stop
 sleep 5s
 rm -rf /usr/openv/analyticscollector/mbs/logs/*
@@ -11,4 +12,5 @@ echo "Deleting /tmp/veritas.netbackup"
 rm -rf /usr/openv/analyticscollector/mbs/swap/netbackup/*
 echo "Deleting swap/netbackup"
 /usr/openv/analyticscollector/mbs/bin/aptare_agent start
+echo "Data collector services started"
 exit 0
